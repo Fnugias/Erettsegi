@@ -1,0 +1,808 @@
+{
+  "Történelem": {
+    "Magyar történelem": [
+      {
+        "question": "Mikor történt a magyar honfoglalás nagyjából?",
+        "options": [
+          "9–10. század",
+          "12–13. század",
+          "15–16. század",
+          "18–19. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki volt az első magyar király, akit általában államalapítónak tekintünk?",
+        "options": [
+          "Árpád",
+          "Szent István",
+          "Károly Róbert",
+          "Mátyás király"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik eseményhez kötődik a magyar államalapítás ünnepe (augusztus 20.)?",
+        "options": [
+          "A koronázás és az államalapítás emléke",
+          "A honfoglalás kezdete",
+          "A török kiűzése",
+          "A kiegyezés"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely dinasztia uralkodott Magyarországon a középkor nagy részében?",
+        "options": [
+          "Habsburg",
+          "Árpád-ház",
+          "Anjou",
+          "Luxemburgi"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi volt a 13. századi tatárjárás (mongol invázió) következménye Magyarországra nézve?",
+        "options": [
+          "Nagy pusztítás és népességcsökkenés",
+          "Területi bővülés",
+          "Gazdasági fellendülés",
+          "A török hódítás kezdete"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik évben volt a mohácsi csata?",
+        "options": [
+          "1492",
+          "1526",
+          "1606",
+          "1703"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi lett a mohácsi csata politikai következménye?",
+        "options": [
+          "Az önálló magyar királyság megszilárdulása",
+          "Az ország három részre szakadásához vezetett",
+          "A Habsburg uralom vége",
+          "A kiegyezés előzménye"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Kinek a nevéhez kötődik a középkori Magyarországban a reneszánsz kultúra terjesztése a 15. században?",
+        "options": [
+          "Hunyadi János",
+          "Mátyás király",
+          "Szent István",
+          "Károly Róbert"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik évszázadban zajlottak a török végvári harcok Magyarországon a legintenzívebben?",
+        "options": [
+          "16–17. század",
+          "12–13. század",
+          "18–19. század",
+          "20. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor zajlott a Rákóczi-szabadságharc?",
+        "options": [
+          "1703–1711",
+          "1848–1849",
+          "1914–1918",
+          "1552–1556"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely esemény volt a 1848–49-es forradalom és szabadságharc célja?",
+        "options": [
+          "Függetlenség és polgári átalakulás",
+          "A Habsburgok hatalmának megszilárdítása",
+          "Gyarmatosítás",
+          "A feudális rendszer megerősítése"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik szerző írta a Függetlenségi nyilatkozatot? (Magyar kontextus helyett: mely vezető játszott szerepet 1848-ban?)",
+        "options": [
+          "Kossuth Lajos",
+          "Deák Ferenc",
+          "Andrássy Gyula",
+          "Tisza István"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Milyen jelentős változás történt 1867-ben Magyarországon?",
+        "options": [
+          "Kiegyezés az Osztrák Birodalommal",
+          "Trianoni békeszerződés",
+          "Forradalom kitörése",
+          "A Tanácsköztársaság kikiáltása"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi volt az Osztrák–Magyar Monarchia államformája a kiegyezés után?",
+        "options": [
+          "Köztársaság",
+          "Dualista monarchia (kettős monarchia)",
+          "Szövetségi állam",
+          "Független Magyar Királyság"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik évben írták alá a trianoni békeszerződést, amely jelentős területi veszteséget okozott Magyarország számára?",
+        "options": [
+          "1918",
+          "1919",
+          "1920",
+          "1921"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mi volt a Tanácsköztársaság Magyarországon?",
+        "options": [
+          "1919-ben rövid ideig fennálló kommunista kormány",
+          "A Habsburg monarchia újjászervezése",
+          "A 1848-as forradalom folytatása",
+          "A kiegyezés utáni politikai rendszer"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik korszakhoz köthető Horthy Miklós kormányzósága?",
+        "options": [
+          "1920–1944",
+          "1918–1920",
+          "1945–1956",
+          "1867–1918"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor tört ki Magyarországon az 1956-os forradalom?",
+        "options": [
+          "1948",
+          "1956",
+          "1968",
+          "1973"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik esemény vezetett a kommunista rendszer megerősödéséhez Magyarországon a II. világháború után?",
+        "options": [
+          "Szovjet megszállás és politikai átrendeződés",
+          "A kiegyezés",
+          "Az 1848-as forradalom",
+          "A trianoni béke"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor egyesítették Buda, Pest és Óbuda városokat (Budapest létrejötte)?",
+        "options": [
+          "1848",
+          "1867",
+          "1873",
+          "1900"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mi volt az 1867-es kiegyezés egyik közvetlen belpolitikai hatása Magyarországon?",
+        "options": [
+          "Politikai stabilizáció és gazdasági fejlesztés",
+          "Idegengyűlölet növekedése",
+          "Azonnali társadalmi forradalom",
+          "Teljes függetlenség"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki volt Deák Ferenc szerepe a 19. század második felében?",
+        "options": [
+          "A kompromisszum (kiegyezés) egyik előkészítője",
+          "Kormányzó",
+          "Forradalmi vezér",
+          "Uralkodó"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely eseményhez kapcsolódik az általános választójog kiterjesztésének folyamata Magyarországon a 20. század elején?",
+        "options": [
+          "I. világháború és az 1918-as politikai átalakulások",
+          "A honfoglalás",
+          "A kiegyezés",
+          "A tatárjárás"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik korszakban volt jellemző a népesség nagyarányú városiasodása Magyarországon?",
+        "options": [
+          "19. század második fele – 20. század eleje",
+          "13. század",
+          "16. század",
+          "9. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik eseményhez kötődik Soroksári út, Gellért-hegy stb. (inkább: mely városrendezési korszak)?",
+        "options": [
+          "Budapesti nagyvárosiasodás a 19. században",
+          "Honfoglalás",
+          "Trianon",
+          "1956"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely szerepet töltötte be Hunyadi János a 15. századi Magyarországon?",
+        "options": [
+          "Hadvezér és kormányzó (kormányzóként is tevékenykedett)",
+          "Király",
+          "Költő",
+          "Tudós"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor volt a német megszállás Magyarországon (nyilas hatalomátvétel későbbi)?",
+        "options": [
+          "1944",
+          "1939",
+          "1941",
+          "1945"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi volt a zsidóság helyzetének tragikus változása Magyarországon a II. világháború idején?",
+        "options": [
+          "Tömeges deportálások és holokauszt",
+          "Gazdasági fellendülés",
+          "Politikai szerepvállalás",
+          "Kulturális fellendülés"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely egyezmény határozta meg Magyarország határait 1920-ban?",
+        "options": [
+          "Trianoni békeszerződés",
+          "Versailles-i béke",
+          "Saint-Germain-i béke",
+          "Versailles után más dokumentum"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik magyar uralkodóhoz kötődik a megerősödő központi hatalom a 15. században?",
+        "options": [
+          "Mátyás király",
+          "Szent István",
+          "IV. Béla",
+          "II. András"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik században volt a társadalmi és gazdasági modernizáció felgyorsulása Magyarországon?",
+        "options": [
+          "19. század",
+          "13. század",
+          "16. század",
+          "9. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi volt a paraszti felkelések jellemző oka a középkori Magyarországon?",
+        "options": [
+          "Földbirtokviszonyok és adóterhek",
+          "Ipari munkásmozgalom",
+          "Kereskedelmi verseny",
+          "Tengerészeti adók"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Milyen jellegű változásokat hozott a 20. század eleji agrárreformok egyes országokban (általános kérdéskapcsolat)?",
+        "options": [
+          "Földelosztás és modernizáció megindulása",
+          "Új vallási rendek létrejötte",
+          "Honfoglalás ideje",
+          "Ipari forradalom vége"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely esemény zárta le formálisan a Habsburg–magyar dualizmust?",
+        "options": [
+          "I. világháború vége és az Osztrák–Magyar Monarchia felbomlása 1918-ban",
+          "A kiegyezés 1867",
+          "Mohács 1526",
+          "Trianon 1920"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mióta számítjuk a magyarországi modern pártrendszer kezdetét (röviden)?",
+        "options": [
+          "19. század második fele (képviselőház és pártok kialakulása)",
+          "9. század",
+          "16. század",
+          "13. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Milyen hatása volt az I. világháborúnak Magyarországra nézve?",
+        "options": [
+          "Politikai összeomlás, területi veszteségek és társadalmi átalakulás",
+          "Gazdasági fellendülés",
+          "Növekedés és stabilitás",
+          "Függetlenség kiterjesztése"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely évben zajlott a második világháború vége Európában, ami Magyarország sorsát is befolyásolta?",
+        "options": [
+          "1943",
+          "1944",
+          "1945",
+          "1946"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mi volt az 1956-os forradalom célja röviden?",
+        "options": [
+          "Szovjet megszállás és kommunista rendszer elleni tiltakozás és reformok",
+          "A monarchia helyreállítása",
+          "Trianon revíziója",
+          "Gazdasági válság megoldása"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik intézményt tekintik gyakran a magyar kulturális élet egyik korai központjának (18–19. század)?",
+        "options": [
+          "Magyar Nemzeti Múzeum",
+          "Parlament",
+          "Budai Vár",
+          "Szent István Bazilika"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely eseményhez kapcsolódik a magyar arisztokrácia politikai szerepének csökkenése a 20. században?",
+        "options": [
+          "I. világháború és az azt követő politikai átrendeződés",
+          "Mohácsi csata",
+          "Honfoglalás",
+          "Középkori inváziók"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely fegyveres konfliktus okozta a legjelentősebb területi átrendezést Magyarország számára a 20. század elején?",
+        "options": [
+          "I. világháború (Trianon)",
+          "II. világháború",
+          "Rákóczi-szabadságharc",
+          "Mohács"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik évhez kapcsolódik általában a(z) Honfoglalás?",
+        "options": [
+          "1526",
+          "1956",
+          "9–10. század",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik évhez kapcsolódik általában a(z) 1956?",
+        "options": [
+          "1526",
+          "9–10. század",
+          "1956",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik évhez kapcsolódik általában a(z) Kiegyezés?",
+        "options": [
+          "1956",
+          "1867",
+          "1526",
+          "Másik válasz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik évhez kapcsolódik általában a(z) Mohács?",
+        "options": [
+          "9–10. század",
+          "1956",
+          "1867",
+          "1526"
+        ],
+        "answer": 4
+      }
+    ],
+    "Egyetemes történelem": [
+      {
+        "question": "Mely évhez kötik a Bastille ostromát, amely a francia forradalom jelképe lett?",
+        "options": [
+          "1776",
+          "1789",
+          "1815",
+          "1848"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mely korszakot nevezik az ipari forradalom kezdetének főként Európában?",
+        "options": [
+          "16–17. század",
+          "18–19. század",
+          "14–15. század",
+          "20. század"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mikor tört ki az I. világháború?",
+        "options": [
+          "1912",
+          "1914",
+          "1918",
+          "1939"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mely évben ért véget a II. világháború Európában?",
+        "options": [
+          "1943",
+          "1944",
+          "1945",
+          "1946"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik évhez kötődik a Magna Carta aláírása Angliában?",
+        "options": [
+          "1215",
+          "1066",
+          "1492",
+          "1789"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor bukott meg hagyományosan a Nyugatrómai Birodalom?",
+        "options": [
+          "410",
+          "476",
+          "800",
+          "1066"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik évben indult Kolumbusz útja, amely Amerikába vezetett?",
+        "options": [
+          "1492",
+          "1500",
+          "1607",
+          "1776"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely korszakhoz köthető a reneszánsz Európában?",
+        "options": [
+          "14–17. század",
+          "9–11. század",
+          "18–19. század",
+          "20. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely eseményhez köthető a reformáció kezdete (Luther fellépése)?",
+        "options": [
+          "1517",
+          "1648",
+          "1789",
+          "1492"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor omlott le Konstantinápoly, ami az ókori-keleti és nyugati hatalmi viszonyokat megváltoztatta?",
+        "options": [
+          "1204",
+          "1453",
+          "1526",
+          "1683"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mely évben volt a waterlooi csata, amely Napóleon bukását jelentette?",
+        "options": [
+          "1805",
+          "1815",
+          "1821",
+          "1799"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mely esemény indította el a modern nemzetállamok kialakulását a 19. században?",
+        "options": [
+          "Ipari forradalom és nemzeti mozgalmak",
+          "Felfedezések kora",
+          "Római Birodalom bukása",
+          "Középkori reformok"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik évben zajlott az orosz forradalom (Bolshevik hatalomátvétel)?",
+        "options": [
+          "1905",
+          "1917",
+          "1922",
+          "1939"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mikor jött létre az ENSZ hivatalosan?",
+        "options": [
+          "1919",
+          "1939",
+          "1945",
+          "1950"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mely háború tartozik a százéves háború időszakába?",
+        "options": [
+          "1337–1453",
+          "1200–1250",
+          "1492–1504",
+          "1600–1650"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik helyszín volt az ókori Mezopotámia egyik központja?",
+        "options": [
+          "Ur",
+          "Athén",
+          "Róma",
+          "Kairó"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik évben volt a nagy fölfedezések kora kezdetének jelzett esemény (Kolumbusz Amerikába érkezése)?",
+        "options": [
+          "1492",
+          "1500",
+          "1517",
+          "1607"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik esemény vezetett Európában a reformáció elterjedéséhez?",
+        "options": [
+          "Luther 95 tézisének közzététele 1517-ben",
+          "Waterloo",
+          "A reneszánsz művészet",
+          "Ipari forradalom"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik évhez köthető a nagy francia forradalom kitörése (Bastille ostroma)?",
+        "options": [
+          "1776",
+          "1789",
+          "1815",
+          "1848"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi volt a központi jellemzője az ipari forradalomnak?",
+        "options": [
+          "Gépekkel történő tömeges termelés és urbanizáció",
+          "Földbirtok növekedés",
+          "Nomád életmód elterjedése",
+          "Irodalom fellendülése"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik állam volt a 19. századi 'világbirodalom' szinonimája a tengeri hatalom miatt?",
+        "options": [
+          "Franciaország",
+          "Nagy-Britannia",
+          "Oroszország",
+          "Spanyolország"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mely esemény gyorsította fel a nemzetállamok kialakulását a 19. században?",
+        "options": [
+          "Nemzeti mozgalmak és gazdasági modernizáció",
+          "Középkori keresztes hadjáratok",
+          "Földrajzi felfedezések vége",
+          "Egyházi reformok"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik évben fejeződött be a második világháború a csendes-óceáni térségben (formálisan)?",
+        "options": [
+          "1944",
+          "1945",
+          "1946",
+          "1947"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi volt a hidegháború fő jellemzője a 20. század második felében?",
+        "options": [
+          "Ideológiai és geopolitikai rivalizálás a szovjet és amerikai tömb között",
+          "Közös európai állam létrehozása",
+          "Egyetlen világkormány létrejötte",
+          "Fegyveres összeolvadás"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik esemény vezetett a Német Birodalom megalakulásához 1871-ben?",
+        "options": [
+          "Porosz vezetésű háborúk és egység kikiáltása",
+          "Francia forradalom",
+          "Ipari forradalom vége",
+          "A reneszánsz"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik birodalom bukott meg az első világháború végén (1918)?",
+        "options": [
+          "Osztrák–Magyar Monarchia",
+          "Oszmán Birodalom",
+          "Orosz Birodalom",
+          "Mindhárom említett"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Mely esemény volt központi oka a II. világháború kitörésének Európában?",
+        "options": [
+          "Német revans és terjeszkedés (pl. Lengyelország lerohanása)",
+          "Vallási konfliktus",
+          "Gazdasági fellendülés",
+          "Ipari forradalom"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik szervezet jött létre a II. világháború után a nemzetközi együttműködés elősegítésére?",
+        "options": [
+          "NAFTA",
+          "NATO",
+          "ENSZ (United Nations)",
+          "EU"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik találmány volt kulcsfontosságú az ipari forradalom korai szakaszában?",
+        "options": [
+          "Gőzgép",
+          "Nyomtatógép",
+          "Elektronikai számítógép",
+          "Repülőgép"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely esemény jellemezte a 19. századi gyarmatosítást?",
+        "options": [
+          "Európai nagyhatalmak terjeszkedése Ázsiában és Afrikában",
+          "A középkori városok fejlődése",
+          "A római birodalom szétesése",
+          "Ipari forradalom vége"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely város számított az antik világ egyik központjának — Athén melyik szerepet töltötte be?",
+        "options": [
+          "Kereskedelmi központ",
+          "Görög kulturális és politikai központ",
+          "Római katonai bázis",
+          "Mezopotámiai város"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik esemény segítette elő az európai integráció kezdetét a II. világháború után?",
+        "options": [
+          "Gazdasági újjáépítés és együttműködés (pl. Marshall-terv és később EU előzményei)",
+          "Ipari forradalom",
+          "Kolonizáció",
+          "Reneszánsz"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor történt a(z) Konstantinápoly bukása?",
+        "options": [
+          "1453",
+          "1492",
+          "1789",
+          "Másik válasz"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor történt a(z) Kolumbusz felfedezése?",
+        "options": [
+          "1789",
+          "1492",
+          "1453",
+          "Másik válasz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mikor történt a(z) Bastille ostrom?",
+        "options": [
+          "1453",
+          "1492",
+          "1789",
+          "Másik válasz"
+        ],
+        "answer": 3
+      }
+    ]
+  }
+}

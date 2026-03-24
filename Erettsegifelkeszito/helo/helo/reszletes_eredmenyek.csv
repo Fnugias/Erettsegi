@@ -1,0 +1,21 @@
+timestamp,user,subject,topic,question,user_answer,correct_answer,correct,elapsed_seconds
+2026-03-10T08:42:19.993143,Bór Levente,Magyar,Mondattan,Melyik rész a mondatban az indoklás jellegű kiegészítés?,,Okhatározó,False,1.04
+2026-03-10T08:42:20.328155,Bór Levente,Magyar,Mondattan,Mit nevezünk összetett mondatnak?,,Több tagmondatból álló mondat,False,0.19
+2026-03-10T08:42:20.691770,Bór Levente,Magyar,Mondattan,Melyik szótagolás hibás?,,kö-nyv,False,0.21
+2026-03-10T08:42:21.063703,Bór Levente,Magyar,Mondattan,Melyik mondatfajta kérdés?,,Kérdő,False,0.23
+2026-03-10T08:42:21.459758,Bór Levente,Magyar,Mondattan,Mi a mellékmondat funkciója?,,Kiegészíti vagy meghatározza az alárendelt viszonyban álló tagmondatot,False,0.24
+2026-03-10T08:42:21.813054,Bór Levente,Magyar,Mondattan,Melyik korszakhoz tartozik Jókai Mór?,,reformkor,False,0.21
+2026-03-10T08:42:22.189391,Bór Levente,Magyar,Mondattan,Melyik a leggyakoribb szórend a magyar mondatban (alap)?,,SVO (Alany–Állítmány–Tárgy),False,0.22
+2026-03-10T08:42:22.603619,Bór Levente,Magyar,Mondattan,Mi a tárgy mondatrész?,,"A cselekvés tárgya, akit/amit ér",False,0.26
+2026-03-10T08:42:22.954640,Bór Levente,Magyar,Mondattan,Melyik kötőszó alárendelő?,,ha,False,0.21
+2026-03-10T08:42:23.511867,Bór Levente,Magyar,Mondattan,Melyik fogalom illik leginkább a 'metafora' meghatározására?,,átvitt értelem,False,0.42
+2026-03-17T08:22:12.449773,Bór Levente,Magyar,Irodalmi korok és irányzatok,Melyik szerzőt társítjuk leginkább a magyar modernizmushoz?,,Ady Endre,False,30.12
+2026-03-17T08:22:42.716237,Bór Levente,Magyar,Irodalmi korok és irányzatok,Melyik időszak jellemző leginkább a modernizmus korszakra?,,19–20. század fordulója,False,30.11
+2026-03-17T08:23:13.000221,Bór Levente,Magyar,Irodalmi korok és irányzatok,A Nyugat folyóirat melyik korszak irodalmi életében volt meghatározó?,,20. század első fele,False,30.13
+2026-03-17T08:23:43.281750,Bór Levente,Magyar,Irodalmi korok és irányzatok,Melyik korszakhoz kötődik a realizmus erős társadalomkritikája Magyarországon?,,Realizmus (19. század közepe–vége),False,30.12
+2026-03-17T08:24:13.595912,Bór Levente,Magyar,Irodalmi korok és irányzatok,Melyik időszak jellemző leginkább a reneszánsz korszakra?,,14–17. század,False,30.16
+2026-03-17T08:24:43.833617,Bór Levente,Magyar,Irodalmi korok és irányzatok,A klasszicizmus melyik ismertetőjelei közé tartozik?,,"Rend, arány, mérték, antik minták követése",False,30.08
+2026-03-17T08:25:14.015563,Bór Levente,Magyar,Irodalmi korok és irányzatok,Melyik korszakhoz kötődik Petőfi Sándor főként?,,Romantika,False,30.02
+2026-03-17T08:25:44.366589,Bór Levente,Magyar,Irodalmi korok és irányzatok,Melyik időszak jellemző leginkább a realizmus korszakra?,,19. század közepe–vége,False,30.19
+2026-03-17T08:26:14.633335,Bór Levente,Magyar,Irodalmi korok és irányzatok,Mi az 'alliteráció' fő eleme?,,azonos kezdőhangok ismétlődése,False,30.12
+2026-03-17T08:26:44.844052,Bór Levente,Magyar,Irodalmi korok és irányzatok,A romantika korszakában melyik motívum jelent meg hangsúlyosan?,,"Természet, érzelem, individualizmus",False,30.05

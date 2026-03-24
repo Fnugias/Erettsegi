@@ -1,0 +1,92 @@
+[
+  {
+    "user": "Bór Levente",
+    "subject": "Matematika",
+    "topic": "Algebra",
+    "score": 0,
+    "total": 2,
+    "time": 3.79,
+    "timestamp": "2026-03-02T18:20:54.868047"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Matematika",
+    "topic": "Algebra",
+    "score": 2,
+    "total": 2,
+    "time": 11.33,
+    "timestamp": "2026-03-02T18:23:28.805922"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Matematika",
+    "topic": "Algebra",
+    "score": 0,
+    "total": 2,
+    "time": 2.7,
+    "timestamp": "2026-03-02T18:29:31.329514"
+  },
+  {
+    "user": "Anonim",
+    "subject": "Magyar",
+    "topic": "Irodalmi korok és irányzatok",
+    "score": 0,
+    "total": 10,
+    "time": 13.56,
+    "timestamp": "2026-03-09T13:26:00.000722"
+  },
+  {
+    "user": "Anonim",
+    "subject": "Magyar",
+    "topic": "Nyelvtan – szófajok",
+    "score": 0,
+    "total": 10,
+    "time": 9.4,
+    "timestamp": "2026-03-09T13:35:11.766542"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Magyar",
+    "topic": "Mondattan",
+    "score": 5,
+    "total": 10,
+    "time": 61.75,
+    "timestamp": "2026-03-09T13:39:11.936693"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Matematika",
+    "topic": "Geometria",
+    "score": 0,
+    "total": 10,
+    "time": 16.29,
+    "timestamp": "2026-03-10T07:42:31.119651"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Magyar",
+    "topic": "Műfajok és műnemek",
+    "score": 0,
+    "total": 10,
+    "time": 37.58,
+    "timestamp": "2026-03-10T07:50:01.747408"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Magyar",
+    "topic": "Mondattan",
+    "score": 0,
+    "total": 10,
+    "time": 4.7,
+    "timestamp": "2026-03-10T08:42:23.638690"
+  },
+  {
+    "user": "Bór Levente",
+    "subject": "Magyar",
+    "topic": "Irodalmi korok és irányzatok",
+    "score": 0,
+    "total": 10,
+    "time": 302.67,
+    "timestamp": "2026-03-17T08:26:44.985444"
+  }
+]

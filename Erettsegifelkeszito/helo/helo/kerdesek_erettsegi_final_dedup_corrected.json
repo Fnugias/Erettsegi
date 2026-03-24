@@ -1,0 +1,2194 @@
+{
+  "Matematika": {
+    "Algebra": [
+      {
+        "question": "Egyszerűsítsd: 3x + 4x",
+        "options": [
+          "7x",
+          "12x",
+          "x^2",
+          "x"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Oldd meg: 2x + 3 = 11",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Oldd meg: 5x = 35",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi az értéke: (-2)^3?",
+        "options": [
+          "-8",
+          "8",
+          "6",
+          "-6"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi az értéke: 2^5?",
+        "options": [
+          "16",
+          "24",
+          "32",
+          "64"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Szorzás: (x+2)(x+3) kifejtve?",
+        "options": [
+          "x^2+5x+6",
+          "x^2+6x+5",
+          "x^2+x+6",
+          "x^2+5"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Oldd meg: x^2 = 49 (x>=0)",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik az algebrai kifejezés?",
+        "options": [
+          "3x+2",
+          "három",
+          "ötödik",
+          "négy"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi az értéke: 10·(2+3)?",
+        "options": [
+          "20",
+          "30",
+          "50",
+          "60"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Oldd meg: (1/2)x = 8",
+        "options": [
+          "8",
+          "12",
+          "16",
+          "4"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Egyszerűsítsd: 6x - 2x",
+        "options": [
+          "4x",
+          "8x",
+          "3x",
+          "2x"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Oldd meg: x - 7 = 2",
+        "options": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi az értéke: 0^5?",
+        "options": [
+          "0",
+          "1",
+          "5",
+          "undefined"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Oldd meg: 3(x+1) = 12",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Egyenlet: 2x + 2x = 16. Mennyi x?",
+        "options": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Oldd meg: 5x + 4 = 5",
+        "options": [
+          "2",
+          "3",
+          "-3",
+          "1/5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 2 = 16",
+        "options": [
+          "0",
+          "1",
+          "5",
+          "7/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 10 = 42",
+        "options": [
+          "6",
+          "1",
+          "5",
+          "4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 3 = 4",
+        "options": [
+          "4",
+          "2",
+          "-1",
+          "1"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 9x + 0 = 47",
+        "options": [
+          "3",
+          "7",
+          "2",
+          "47/9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 2x + 9 = 38",
+        "options": [
+          "11",
+          "12",
+          "15",
+          "29/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 6 = 7",
+        "options": [
+          "2",
+          "4",
+          "-2",
+          "1"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 10 = 3",
+        "options": [
+          "-3",
+          "-4",
+          "1",
+          "-7/6"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 9x + 12 = 49",
+        "options": [
+          "6",
+          "7",
+          "5",
+          "37/9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 3x + 0 = 49",
+        "options": [
+          "19",
+          "13",
+          "17",
+          "49/3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 9x + 7 = 41",
+        "options": [
+          "0",
+          "5",
+          "1",
+          "34/9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 12 = 48",
+        "options": [
+          "9",
+          "4",
+          "7",
+          "6"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 7 = 47",
+        "options": [
+          "41",
+          "42",
+          "37",
+          "40"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 11 = 47",
+        "options": [
+          "1",
+          "5",
+          "7",
+          "9/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 1 = 9",
+        "options": [
+          "3",
+          "-1",
+          "-2",
+          "4/3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 5 = 22",
+        "options": [
+          "4",
+          "5",
+          "0",
+          "17/8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 2 = 5",
+        "options": [
+          "-2",
+          "3",
+          "1",
+          "1/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 5 = 3",
+        "options": [
+          "-2",
+          "3",
+          "2",
+          "-2/5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 9x + 11 = 26",
+        "options": [
+          "-1",
+          "3",
+          "4",
+          "5/3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 2x + 12 = 34",
+        "options": [
+          "14",
+          "8",
+          "13",
+          "11"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 2x + 11 = 27",
+        "options": [
+          "9",
+          "5",
+          "6",
+          "8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 0 = 36",
+        "options": [
+          "5",
+          "4",
+          "8",
+          "36/5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 7x + 8 = 21",
+        "options": [
+          "-2",
+          "4",
+          "-1",
+          "13/7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 3 = 12",
+        "options": [
+          "10",
+          "7",
+          "12",
+          "9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 0 = 34",
+        "options": [
+          "6",
+          "2",
+          "5",
+          "17/4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 3x + 5 = 44",
+        "options": [
+          "16",
+          "10",
+          "15",
+          "13"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 7x + 11 = 9",
+        "options": [
+          "-2",
+          "3",
+          "1",
+          "-2/7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 12 = 35",
+        "options": [
+          "8",
+          "2",
+          "3",
+          "23/4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 6 = 9",
+        "options": [
+          "-2",
+          "-3",
+          "2",
+          "3/4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 7x + 9 = 18",
+        "options": [
+          "2",
+          "-1",
+          "-2",
+          "9/7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 12 = 49",
+        "options": [
+          "11",
+          "12",
+          "7",
+          "37/4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 5 = 31",
+        "options": [
+          "0",
+          "4",
+          "5",
+          "13/4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 2 = 17",
+        "options": [
+          "1",
+          "4",
+          "6",
+          "3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 7 = 6",
+        "options": [
+          "-2",
+          "1",
+          "-3",
+          "-1/4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 10 = 12",
+        "options": [
+          "2",
+          "-3",
+          "-2",
+          "1/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 12 = 8",
+        "options": [
+          "-3",
+          "-6",
+          "-2",
+          "-4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 7 = 6",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "-1/5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 7x + 3 = 29",
+        "options": [
+          "6",
+          "4",
+          "1",
+          "26/7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 9 = 2",
+        "options": [
+          "-10",
+          "-4",
+          "-9",
+          "-7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 3x + 1 = 50",
+        "options": [
+          "17",
+          "13",
+          "14",
+          "49/3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 3x + 0 = 45",
+        "options": [
+          "12",
+          "13",
+          "18",
+          "15"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 8 = 45",
+        "options": [
+          "2",
+          "7",
+          "6",
+          "37/8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 2 = 48",
+        "options": [
+          "4",
+          "10",
+          "5",
+          "23/3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 9x + 3 = 45",
+        "options": [
+          "6",
+          "5",
+          "2",
+          "14/3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 3x + 8 = 47",
+        "options": [
+          "11",
+          "10",
+          "16",
+          "13"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 9 = 40",
+        "options": [
+          "8",
+          "3",
+          "7",
+          "31/6"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 7x + 4 = 45",
+        "options": [
+          "3",
+          "8",
+          "7",
+          "41/7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 7 = 16",
+        "options": [
+          "-2",
+          "2",
+          "3",
+          "3/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 5 = 3",
+        "options": [
+          "-3",
+          "3",
+          "-2",
+          "-1/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 3 = 3",
+        "options": [
+          "-3",
+          "-2",
+          "1",
+          "0"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 8 = 37",
+        "options": [
+          "5",
+          "6",
+          "0",
+          "29/8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 6x + 12 = 33",
+        "options": [
+          "0",
+          "1",
+          "5",
+          "7/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 4x + 7 = 49",
+        "options": [
+          "12",
+          "8",
+          "13",
+          "21/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 8 = 50",
+        "options": [
+          "11",
+          "10",
+          "5",
+          "42/5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 9 = 49",
+        "options": [
+          "5",
+          "9",
+          "11",
+          "8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 7 = 15",
+        "options": [
+          "4",
+          "-1",
+          "3",
+          "1"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 2x + 4 = 5",
+        "options": [
+          "1",
+          "-2",
+          "2",
+          "1/2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 1x + 4 = 34",
+        "options": [
+          "27",
+          "31",
+          "28",
+          "30"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 8x + 5 = 0",
+        "options": [
+          "2",
+          "-3",
+          "3",
+          "-5/8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Oldd meg: 5x + 7 = 0",
+        "options": [
+          "2",
+          "-4",
+          "1",
+          "-7/5"
+        ],
+        "answer": 4
+      }
+    ],
+    "Százalékszámítás": [
+      {
+        "question": "Mennyi a 20%-a 150-nek?",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 10%-a 80-nak?",
+        "options": [
+          "6",
+          "8",
+          "10",
+          "12"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Ha 200-ból 15% hiányzik, mennyi a hiány?",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Egy áru eredeti ára 1000 Ft, 20% kedvezmény. Mekkora az ára?",
+        "options": [
+          "800 Ft",
+          "820 Ft",
+          "780 Ft",
+          "850 Ft"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha valami 150%-ra nő, mennyi lesz 100 Ft-ból?",
+        "options": [
+          "150 Ft",
+          "125 Ft",
+          "100 Ft",
+          "200 Ft"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a 5%-a 400-nak?",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi a 50%-a 90-nek?",
+        "options": [
+          "40",
+          "45",
+          "50",
+          "55"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Ár 1200 Ft-ról 25%-kal csökken. Mekkora az új ár?",
+        "options": [
+          "900 Ft",
+          "1000 Ft",
+          "950 Ft",
+          "800 Ft"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a 12.5%-a 160-nak?",
+        "options": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Ha valami 10%-kal csökken, majd újra 10%-kal csökken, az eredetihez képest mennyi az arány?",
+        "options": [
+          "81%",
+          "80%",
+          "90%",
+          "100%"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a 125%-a 80-nak?",
+        "options": [
+          "80",
+          "90",
+          "100",
+          "110"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Ha 300-ból 18% adó van, mennyi az összeg adóval?",
+        "options": [
+          "354",
+          "360",
+          "350",
+          "340"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a 30%-a 250-nek?",
+        "options": [
+          "60",
+          "70",
+          "75",
+          "80"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Ha valami 40%-kal nő, hányszoros lesz az eredetihez képest?",
+        "options": [
+          "1.4-szer",
+          "0.6-szor",
+          "1.3-szor",
+          "1.5-szer"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a 3%-a 1000-nek?",
+        "options": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 20%-a 250-nak?",
+        "options": [
+          "75",
+          "62",
+          "50",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 20%-a 200-nak?",
+        "options": [
+          "60",
+          "50",
+          "40",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 20%-a 400-nak?",
+        "options": [
+          "100",
+          "80",
+          "Másik válasz",
+          "Nem tudom"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi a 25%-a 400-nak?",
+        "options": [
+          "120",
+          "140",
+          "100",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 5%-a 250-nak?",
+        "options": [
+          "38",
+          "12",
+          "Másik válasz",
+          "Nem tudom"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi a 25%-a 250-nak?",
+        "options": [
+          "75",
+          "88",
+          "62",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 25%-a 100-nak?",
+        "options": [
+          "35",
+          "30",
+          "25",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 15%-a 200-nak?",
+        "options": [
+          "50",
+          "40",
+          "30",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 10%-a 250-nak?",
+        "options": [
+          "38",
+          "50",
+          "25",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 5%-a 100-nak?",
+        "options": [
+          "10",
+          "15",
+          "5",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 15%-a 400-nak?",
+        "options": [
+          "100",
+          "80",
+          "60",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 15%-a 100-nak?",
+        "options": [
+          "20",
+          "25",
+          "15",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 5%-a 200-nak?",
+        "options": [
+          "30",
+          "20",
+          "10",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 25%-a 200-nak?",
+        "options": [
+          "60",
+          "70",
+          "50",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 10%-a 100-nak?",
+        "options": [
+          "20",
+          "10",
+          "Másik válasz",
+          "Nem tudom"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi a 15%-a 250-nak?",
+        "options": [
+          "50",
+          "62",
+          "38",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 20%-a 100-nak?",
+        "options": [
+          "30",
+          "20",
+          "Másik válasz",
+          "Nem tudom"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi a 10%-a 400-nak?",
+        "options": [
+          "60",
+          "80",
+          "40",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mennyi a 10%-a 200-nak?",
+        "options": [
+          "40",
+          "30",
+          "20",
+          "Másik válasz"
+        ],
+        "answer": 3
+      }
+    ],
+    "Függvények": [
+      {
+        "question": "Mi a lineáris függvény általános alakja?",
+        "options": [
+          "y = ax + b",
+          "y = ax^2 + b",
+          "y = a/x",
+          "y = ab"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a zérushely jelentése?",
+        "options": [
+          "Ahol y = 0",
+          "Ahol x = 0",
+          "Ahol y = 1",
+          "Ahol x = 1"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik függvénynek állandó a növekedése?",
+        "options": [
+          "Lineáris",
+          "Másodfokú",
+          "Exponenciális",
+          "Logaritmikus"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha y = 2x + 3, mi y, ha x = 1?",
+        "options": [
+          "5",
+          "4",
+          "3",
+          "2"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Milyen a grafikon, ha az együttható pozitív?",
+        "options": [
+          "Emelkedő",
+          "Csökkenő",
+          "Vízszintes",
+          "Függőleges"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a monoton növekedés jelentése?",
+        "options": [
+          "Mindig növekszik",
+          "Mindig csökken",
+          "Állandó",
+          "Változó"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a másodfokú függvény jellemzője?",
+        "options": [
+          "Parabola",
+          "Egyenes",
+          "Hiparbola",
+          "Cikloida"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a függvény értékhalmaza?",
+        "options": [
+          "Kimeneti értékek készlete",
+          "Bemeneti értékek készlete",
+          "Grafikon",
+          "Képlet"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a függvény értéke x = 0 esetén y = ax + b formában?",
+        "options": [
+          "b",
+          "a",
+          "0",
+          "ab"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor nevezünk függvényt injektívnak?",
+        "options": [
+          "Ha két különböző bemenet különböző kimenetet ad",
+          "Ha mindig ugyanazt adja",
+          "Ha csak pozitív értékei vannak",
+          "Ha lineáris"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha y = -x + 2, mi a meredekség?",
+        "options": [
+          "-1",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Hány zérushelye lehet egy másodfokú függvénynek maximum?",
+        "options": [
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a lineáris függvény meredeksége, ha y = 3x + 1?",
+        "options": [
+          "3",
+          "1",
+          "0",
+          "-3"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi határozza meg a lineáris függvény eltolását függőlegesen?",
+        "options": [
+          "b együttható",
+          "a együttható",
+          "x értéke",
+          "y értéke"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha y = 0x + 5, milyen a grafikon?",
+        "options": [
+          "Vízszintes",
+          "Függőleges",
+          "Emelkedő",
+          "Csökkenő"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha y = -4x + 9, mennyi y, ha x = 1?",
+        "options": [
+          "7",
+          "2",
+          "8",
+          "5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 8, mennyi y, ha x = 2?",
+        "options": [
+          "17",
+          "16",
+          "12",
+          "14"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 2x + -4, mennyi y, ha x = -1?",
+        "options": [
+          "-5",
+          "-8",
+          "-9",
+          "-6"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 4x + -2, mennyi y, ha x = -3?",
+        "options": [
+          "-16",
+          "-17",
+          "-11",
+          "-14"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -2x + -5, mennyi y, ha x = 0?",
+        "options": [
+          "-8",
+          "-7",
+          "-2",
+          "-5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -3x + 9, mennyi y, ha x = 6?",
+        "options": [
+          "-12",
+          "-6",
+          "-8",
+          "-9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 4x + 10, mennyi y, ha x = 4?",
+        "options": [
+          "27",
+          "28",
+          "29",
+          "26"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + -1, mennyi y, ha x = 5?",
+        "options": [
+          "-28",
+          "-24",
+          "-29",
+          "-26"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 2x + 10, mennyi y, ha x = -1?",
+        "options": [
+          "6",
+          "11",
+          "10",
+          "8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + -2, mennyi y, ha x = 2?",
+        "options": [
+          "-7",
+          "-1",
+          "-3",
+          "-4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 9, mennyi y, ha x = 1?",
+        "options": [
+          "9",
+          "13",
+          "10",
+          "12"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -4x + 4, mennyi y, ha x = 6?",
+        "options": [
+          "-19",
+          "-22",
+          "-23",
+          "-20"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 2x + 6, mennyi y, ha x = 5?",
+        "options": [
+          "14",
+          "18",
+          "17",
+          "16"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -2x + 7, mennyi y, ha x = 4?",
+        "options": [
+          "-4",
+          "2",
+          "0",
+          "-1"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + 6, mennyi y, ha x = 0?",
+        "options": [
+          "3",
+          "7",
+          "8",
+          "6"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 5x + -4, mennyi y, ha x = 6?",
+        "options": [
+          "29",
+          "28",
+          "27",
+          "26"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + 8, mennyi y, ha x = -2?",
+        "options": [
+          "13",
+          "8",
+          "12",
+          "10"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -2x + 7, mennyi y, ha x = 6?",
+        "options": [
+          "-7",
+          "-2",
+          "-8",
+          "-5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -3x + -3, mennyi y, ha x = -2?",
+        "options": [
+          "0",
+          "5",
+          "6",
+          "3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -4x + 3, mennyi y, ha x = -3?",
+        "options": [
+          "12",
+          "18",
+          "13",
+          "15"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -2x + 10, mennyi y, ha x = -2?",
+        "options": [
+          "12",
+          "17",
+          "15",
+          "14"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 5x + 10, mennyi y, ha x = -1?",
+        "options": [
+          "7",
+          "8",
+          "6",
+          "5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + 5, mennyi y, ha x = 2?",
+        "options": [
+          "4",
+          "1",
+          "5",
+          "3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 1x + 0, mennyi y, ha x = -2?",
+        "options": [
+          "-5",
+          "0",
+          "-4",
+          "-2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 5x + 2, mennyi y, ha x = 4?",
+        "options": [
+          "25",
+          "24",
+          "20",
+          "22"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 7, mennyi y, ha x = 5?",
+        "options": [
+          "19",
+          "25",
+          "23",
+          "22"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + 8, mennyi y, ha x = -3?",
+        "options": [
+          "26",
+          "21",
+          "20",
+          "23"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + -1, mennyi y, ha x = 6?",
+        "options": [
+          "14",
+          "15",
+          "19",
+          "17"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + -1, mennyi y, ha x = -3?",
+        "options": [
+          "4",
+          "5",
+          "3",
+          "2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 4x + 8, mennyi y, ha x = 2?",
+        "options": [
+          "14",
+          "18",
+          "19",
+          "16"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -2x + 1, mennyi y, ha x = 5?",
+        "options": [
+          "-11",
+          "-7",
+          "-8",
+          "-9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 2, mennyi y, ha x = 6?",
+        "options": [
+          "17",
+          "23",
+          "22",
+          "20"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -4x + -4, mennyi y, ha x = -3?",
+        "options": [
+          "9",
+          "10",
+          "11",
+          "8"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 0, mennyi y, ha x = -1?",
+        "options": [
+          "-5",
+          "-1",
+          "-6",
+          "-3"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + -3, mennyi y, ha x = -1?",
+        "options": [
+          "3",
+          "5",
+          "-1",
+          "2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 8, mennyi y, ha x = -2?",
+        "options": [
+          "5",
+          "0",
+          "3",
+          "2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -4x + -5, mennyi y, ha x = 6?",
+        "options": [
+          "-28",
+          "-32",
+          "-27",
+          "-29"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -3x + 8, mennyi y, ha x = 4?",
+        "options": [
+          "-7",
+          "-3",
+          "-2",
+          "-4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 1x + 10, mennyi y, ha x = 6?",
+        "options": [
+          "19",
+          "18",
+          "14",
+          "16"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -4x + 10, mennyi y, ha x = 0?",
+        "options": [
+          "12",
+          "11",
+          "7",
+          "10"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + -3, mennyi y, ha x = -3?",
+        "options": [
+          "9",
+          "14",
+          "15",
+          "12"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 5x + 1, mennyi y, ha x = 4?",
+        "options": [
+          "23",
+          "22",
+          "24",
+          "21"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + 0, mennyi y, ha x = 5?",
+        "options": [
+          "-23",
+          "-27",
+          "-28",
+          "-25"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + 2, mennyi y, ha x = -3?",
+        "options": [
+          "7",
+          "6",
+          "2",
+          "5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 2x + 9, mennyi y, ha x = 4?",
+        "options": [
+          "20",
+          "15",
+          "14",
+          "17"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 4x + 3, mennyi y, ha x = 6?",
+        "options": [
+          "29",
+          "30",
+          "25",
+          "27"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -4x + 8, mennyi y, ha x = -3?",
+        "options": [
+          "17",
+          "22",
+          "18",
+          "20"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 1x + 4, mennyi y, ha x = 0?",
+        "options": [
+          "5",
+          "1",
+          "2",
+          "4"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 4x + 3, mennyi y, ha x = 1?",
+        "options": [
+          "10",
+          "8",
+          "9",
+          "7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + -1, mennyi y, ha x = -2?",
+        "options": [
+          "10",
+          "7",
+          "11",
+          "9"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -1x + -4, mennyi y, ha x = 6?",
+        "options": [
+          "-9",
+          "-13",
+          "-12",
+          "-10"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + 5, mennyi y, ha x = 0?",
+        "options": [
+          "2",
+          "7",
+          "8",
+          "5"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 3x + 5, mennyi y, ha x = 6?",
+        "options": [
+          "26",
+          "20",
+          "25",
+          "23"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -2x + 4, mennyi y, ha x = -1?",
+        "options": [
+          "9",
+          "7",
+          "3",
+          "6"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -3x + 9, mennyi y, ha x = 3?",
+        "options": [
+          "3",
+          "-2",
+          "1",
+          "0"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -5x + 3, mennyi y, ha x = 1?",
+        "options": [
+          "-1",
+          "-5",
+          "-4",
+          "-2"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = -3x + 2, mennyi y, ha x = 3?",
+        "options": [
+          "-6",
+          "-5",
+          "-9",
+          "-7"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 5x + -3, mennyi y, ha x = -3?",
+        "options": [
+          "-17",
+          "-15",
+          "-16",
+          "-18"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ha y = 2x + 2, mennyi y, ha x = 1?",
+        "options": [
+          "2",
+          "5",
+          "7",
+          "4"
+        ],
+        "answer": 4
+      }
+    ],
+    "Geometria": [
+      {
+        "question": "Mennyi egy háromszög belső szögeinek összege?",
+        "options": [
+          "90°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik a kör területének képlete?",
+        "options": [
+          "2πr",
+          "πr^2",
+          "πd",
+          "r^2"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi a derékszögű háromszög átfogója, ha befogók 3 és 4?",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "4"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mekkora a négyzet területe, ha oldala 6 cm?",
+        "options": [
+          "12 cm^2",
+          "36 cm^2",
+          "18 cm^2",
+          "24 cm^2"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi egy kör kerülete, ha r = 7? (π-t hagyd π-nek)",
+        "options": [
+          "14π",
+          "49π",
+          "7π",
+          "28π"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a hasonlóság feltétele háromszögeknél?",
+        "options": [
+          "Oldalak aránya megegyezik",
+          "Területek megegyeznek",
+          "Szögek nem fontosak",
+          "Csak az egyik oldal egyezik"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a trapéz területe, ha alapok 5 és 7, magasság 4?",
+        "options": [
+          "24",
+          "48",
+          "12",
+          "22"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a téglatest térfogata, ha a=2, b=3, c=4?",
+        "options": [
+          "9",
+          "24",
+          "12",
+          "20"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mennyi egy szabályos háromszög szöge?",
+        "options": [
+          "60°",
+          "45°",
+          "30°",
+          "90°"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mekkora a kör sugarának és átmérőjének kapcsolata?",
+        "options": [
+          "d = 2r",
+          "r = 2d",
+          "d = r",
+          "r = d^2"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a Pitagorasz-tétel?",
+        "options": [
+          "a^2 + b^2 = c^2",
+          "a + b = c",
+          "ab = c^2",
+          "a^2 - b^2 = c"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi egy kör területe d = 10 esetén?",
+        "options": [
+          "25π",
+          "100π",
+          "50π",
+          "10π"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mekkora egy kocka éle, ha térfogata 27?",
+        "options": [
+          "3",
+          "9",
+          "6",
+          "27"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik az egyenlő szárú háromszög tulajdonsága?",
+        "options": [
+          "Két oldal egyenlő",
+          "Minden oldal különböző",
+          "Minden oldal egyenlő",
+          "Nincs szimmetria"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mennyi a körív hossza, ha a teljes kör 2πr és keresünk 1/4-ét?",
+        "options": [
+          "(1/2)πr",
+          "(1/4)2πr",
+          "(1/4)πr",
+          "(1/4)2r"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mekkora a négyzet területe, ha oldala 8 cm?",
+        "options": [
+          "16 cm^2",
+          "32 cm^2",
+          "64 cm^2",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mekkora a négyzet területe, ha oldala 3 cm?",
+        "options": [
+          "6 cm^2",
+          "4 cm^2",
+          "9 cm^2",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mekkora a négyzet területe, ha oldala 5 cm?",
+        "options": [
+          "10 cm^2",
+          "12 cm^2",
+          "25 cm^2",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mekkora a négyzet területe, ha oldala 2 cm?",
+        "options": [
+          "4 cm^2",
+          "2 cm^2",
+          "Másik válasz",
+          "Nem tudom"
+        ],
+        "answer": 1
+      }
+    ],
+    "Statisztika": [
+      {
+        "question": "Hogyan számoljuk az átlagot?",
+        "options": [
+          "Összeg osztva darabszámmal",
+          "Leggyakoribb érték",
+          "Sorba rendezés közepe",
+          "Nincs értelme"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a medián?",
+        "options": [
+          "Leggyakoribb érték",
+          "Sorba rendezett adatok közepe",
+          "Átlag",
+          "Legkisebb érték"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi a módusz?",
+        "options": [
+          "Leggyakoribb érték",
+          "Átlag",
+          "Medián",
+          "Legnagyobb érték"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a szórás egyszerűen?",
+        "options": [
+          "Adatok szóródása az átlag körül",
+          "Átlag",
+          "Medián",
+          "Legnagyobb adat"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a terjedelem (range)?",
+        "options": [
+          "Max - min",
+          "Átlag",
+          "Medián",
+          "Szórás"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha az adatok: 2, 3, 3, 5, mi a medián?",
+        "options": [
+          "3",
+          "2.5",
+          "3.5",
+          "4"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha adatok: 1, 2, 3, 4, 5, mi az átlag?",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik diagram alkalmas gyakoriság ábrázolására?",
+        "options": [
+          "Hisztogram",
+          "Vonaldiagram",
+          "Pontdiagram",
+          "Táblázat"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a kumulált gyakoriság?",
+        "options": [
+          "Összegzett gyakoriság",
+          "Egyes adatok gyakorisága",
+          "Átlag",
+          "Medián"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit mutat a percentilis?",
+        "options": [
+          "Adat elhelyezkedését százalékos arányban",
+          "Átlagot",
+          "Móduszt",
+          "Szórást"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mikor használunk mediánt inkább, mint átlagot?",
+        "options": [
+          "Ha kiugró értékek vannak",
+          "Ha minden adat azonos",
+          "Mindig",
+          "Soha"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a relatív gyakoriság?",
+        "options": [
+          "Gyakoriság osztva össz gyakorisággal",
+          "Gyakoriság önmagában",
+          "Átlag",
+          "Medián"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik mérőszám érzékeny a kiugró értékekre?",
+        "options": [
+          "Átlag",
+          "Medián",
+          "Módusz",
+          "Terjedelem"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ha adatok: 4, 5, 6, 7, 8, mi a medián?",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "6.5"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a valószínűségi eloszlás egyik példája?",
+        "options": [
+          "Normál eloszlás",
+          "Szorzat",
+          "Oszd el",
+          "Átlag"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik állítás igaz matematikában?",
+        "options": [
+          "Hibás1",
+          "Hibás2",
+          "Hibás3",
+          "Alapvető tétel"
+        ],
+        "answer": 4
+      }
+    ]
+  }
+}

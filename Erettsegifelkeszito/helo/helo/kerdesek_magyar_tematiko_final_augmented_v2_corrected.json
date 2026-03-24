@@ -1,0 +1,1848 @@
+{
+  "Magyar": {
+    "Irodalmi korok és irányzatok": [
+      {
+        "question": "Melyik korszakra jellemző a reneszánsz?",
+        "options": [
+          "14–17. század",
+          "9–11. század",
+          "18–19. század",
+          "20. század"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik jelző illik a barokk irodalomra leginkább?",
+        "options": [
+          "Tömör és egyszerű",
+          "Díszített és ellentétes képekre épülő",
+          "Modern és töredezett",
+          "Realista és tárgyilagos"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A romantika korszakában melyik motívum jelent meg hangsúlyosan?",
+        "options": [
+          "Értelem és ész",
+          "Természet, érzelem, individualizmus",
+          "Technológiai haladás",
+          "Történeti realizmus"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A realizmus irodalmi irányzat célja leginkább:",
+        "options": [
+          "A belső lelki állapotok szimbolikus ábrázolása",
+          "Az érzések és szubjektív benyomások kiemelése",
+          "A társadalom és hétköznapi valóság tárgyilagos bemutatása",
+          "A mitológiai hősök költői ábrázolása"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik szerzőt társítjuk leginkább a magyar modernizmushoz?",
+        "options": [
+          "Arany János",
+          "Ady Endre",
+          "Petőfi Sándor",
+          "Jókai Mór"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Az avantgárd művészet leginkább mit tesz?",
+        "options": [
+          "Kísérletezéssel és új formák keresésével szakít a hagyományokkal",
+          "Hűen követi a klasszikus formákat",
+          "Csak történelmi témákat dolgoz fel",
+          "Tisztán realista ábrázolást nyújt"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "A felvilágosodás korára melyik érték volt jellemző?",
+        "options": [
+          "Hagyományőrzés",
+          "Ész és tudományosság hangsúlyozása",
+          "Romantikus érzelemkifejezés",
+          "Antik mitológia kultusz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A klasszicizmus melyik ismertetőjelei közé tartozik?",
+        "options": [
+          "Rend, arány, mérték, antik minták követése",
+          "Extrém kísérletezés és töredezettség",
+          "Urbanizáció és ipari motívumok",
+          "Barokk díszítettség"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely korszakban kap nagy szerepet a nemzeti öntudat a magyar irodalomban?",
+        "options": [
+          "Középkor",
+          "19. század",
+          "18. század eleje",
+          "20. század vége"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik korszakhoz kötődik a realizmus erős társadalomkritikája Magyarországon?",
+        "options": [
+          "Romantika",
+          "Realizmus (19. század közepe–vége)",
+          "Avantgárd",
+          "Reneszánsz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A szimbolizmusra jellemző:",
+        "options": [
+          "Tárgyilagos leírás és kronologikus történetvezetés",
+          "Szimbólumok, jelképek és belső hangok hangsúlya",
+          "Kizárólag történelmi témák",
+          "Pusztán tudományos szöveg"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A Nyugat folyóirat melyik korszak irodalmi életében volt meghatározó?",
+        "options": [
+          "19. század eleje",
+          "20. század első fele",
+          "Középkor",
+          "21. század vége"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik korszakhoz kötődik Petőfi Sándor főként?",
+        "options": [
+          "Romantika",
+          "Modernizmus",
+          "Reneszánsz",
+          "Realizmus"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "A groteszk irodalmi eszközök gyakran:",
+        "options": [
+          "Fokozzák a komikumot és a borzalmat egyszerre",
+          "Csak lírai hangvételűek",
+          "Mindig didaktikusak",
+          "Történelmi regények sajátjai"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "A posztmodern irodalomra melyik jellemző?",
+        "options": [
+          "Egyszerű, lineáris elbeszélés",
+          "Intertextualitás, játékosság, ironikus reflexió",
+          "Kizárólag lírai művek",
+          "Csak epikai nagyformák"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik időszak jellemző leginkább a realizmus korszakra?",
+        "options": [
+          "14–17. század",
+          "19. század",
+          "17–18. század",
+          "19. század közepe–vége"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Melyik időszak jellemző leginkább a barokk korszakra?",
+        "options": [
+          "19. század",
+          "19. század közepe–vége",
+          "14–17. század",
+          "17–18. század"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Melyik időszak jellemző leginkább a romantika korszakra?",
+        "options": [
+          "14–17. század",
+          "19. század közepe–vége",
+          "17–18. század",
+          "19. század"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Melyik időszak jellemző leginkább a modernizmus korszakra?",
+        "options": [
+          "17–18. század",
+          "19–20. század fordulója",
+          "19. század közepe–vége",
+          "Másik válasz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik időszak jellemző leginkább a reneszánsz korszakra?",
+        "options": [
+          "19–20. század fordulója",
+          "19. század közepe–vége",
+          "19. század",
+          "14–17. század"
+        ],
+        "answer": 4
+      },
+      {
+        "answer": 0,
+        "question": "Melyik mondatban van alanyi állítmány?",
+        "options": [
+          "A gyerekek játszanak.",
+          "A képet a lány festette.",
+          "A feladatot megoldották.",
+          "A házat felújították."
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Kinek a műve a 'Pál utcai fiúk'?",
+        "options": [
+          "Molnár Ferenc",
+          "Jókai Mór",
+          "Gárdonyi Géza",
+          "Mikszáth Kálmán"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik szó a melléknév?",
+        "options": [
+          "szép",
+          "fut",
+          "belül",
+          "minden"
+        ]
+      },
+      {
+        "answer": 3,
+        "question": "Melyik mondatban van helyesírási hiba?",
+        "options": [
+          "Sokat tanultam tegnap.",
+          "Tegnap sokat tanultam.",
+          "Megnéztem a filmet.",
+          "Megneztem a filmet."
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Mi az 'alliteráció' fő eleme?",
+        "options": [
+          "azonos kezdőhangok ismétlődése",
+          "ismételt rím",
+          "hosszú mondatszerkezet",
+          "szokatlan szóhasználat"
+        ]
+      },
+      {
+        "question": "Melyik szó írható külön?",
+        "options": [
+          "valamiért",
+          "valamiért 2",
+          "valamiért 3",
+          "valami érdekében"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a hasonlat jellemzője?",
+        "options": [
+          "szimbólum",
+          "két dolog összehasonlítása 'mint' szóval",
+          "barokk alakzat",
+          "azonos kezdőhangok ismétlődése"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik versműfaj jellemzője a rímszerkezet?",
+        "options": [
+          "eposz",
+          "esszé",
+          "refrén",
+          "vers"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik szerző a szimbolizmushoz kötődik?",
+        "options": [
+          "Kossuth Lajos",
+          "Mikszáth Kálmán",
+          "Jókai Mór",
+          "Ady Endre"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mi az előnye a vázlatkészítésnek olvasás közben?",
+        "options": [
+          "kitakarja a lényeget",
+          "segít rendszerezni a fő gondolatokat",
+          "megnöveli a szó szerinti idézetek számát",
+          "helyettesíti az olvasást"
+        ],
+        "answer": 1
+      }
+    ],
+    "Szerzők és műveik": [
+      {
+        "question": "Ki írta a 'Toldit'?",
+        "options": [
+          "Petőfi Sándor",
+          "Arany János",
+          "Jókai Mór",
+          "Ady Endre"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Ki a 'János vitéz' szerzője?",
+        "options": [
+          "Arany János",
+          "Petőfi Sándor",
+          "Jókai Mór",
+          "Molnár Ferenc"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Ki írta az 'Az ember tragédiája' című művet?",
+        "options": [
+          "Madách Imre",
+          "Arany János",
+          "Petőfi Sándor",
+          "Móricz Zsigmond"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki a 'Pál utcai fiúk' szerzője?",
+        "options": [
+          "Molnár Ferenc",
+          "Jókai Mór",
+          "Móricz Zsigmond",
+          "Kosztolányi Dezső"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Himnuszt'?",
+        "options": [
+          "Kölcsey Ferenc",
+          "Vörösmarty Mihály",
+          "Petőfi Sándor",
+          "Arany János"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik szerzőt társítjuk Ady Endre-hez?",
+        "options": [
+          "Realizmus",
+          "Modernizmus és szimbolizmus hatása",
+          "Reneszánsz",
+          "Barokk"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Ki írta a 'Bánk bánt'?",
+        "options": [
+          "Katona József",
+          "Madách Imre",
+          "Jókai Mór",
+          "Arany János"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Jelky' vagy más ifjúsági regényt? (Pál utcai fiúk szerzője)",
+        "options": [
+          "Molnár Ferenc",
+          "Petőfi Sándor",
+          "Kosztolányi Dezső",
+          "Móricz Zsigmond"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Faust'-ot (német szerző)?",
+        "options": [
+          "Goethe",
+          "Shakespeare",
+          "Homer",
+          "Dante"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki a 20. századi magyar költők közül a Nyugat meghatározó szerzője?",
+        "options": [
+          "Babits Mihály",
+          "Szent István",
+          "Kölcsey Ferenc",
+          "Mátyás király"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'József Attila' költészetében gyakran szereplő műveket? (Ki volt József Attila?)",
+        "options": [
+          "Költő",
+          "Regényíró",
+          "Dramaturg",
+          "Történész"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Gondolatok a magyarságról' típusú esszéket (példa nélkülözhetetlen szerző)?",
+        "options": [
+          "Deák Ferenc",
+          "Kölcsey Ferenc",
+          "Babits Mihály",
+          "Arany János"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mely szerző kötődik a realizmus korszakához Magyarországon?",
+        "options": [
+          "Jókai Mór",
+          "Petőfi Sándor",
+          "Ady Endre",
+          "Babits Mihály"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta az 'Édes Annát'?",
+        "options": [
+          "Krasznahorkai László",
+          "Móricz Zsigmond",
+          "Molnár Ferenc",
+          "Kosztolányi Dezső"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mely szerző nevéhez fűződik a 'Nyugat' folyóirat alapítása és szerkesztése?",
+        "options": [
+          "Babits Mihály és Kosztolányi Dezső",
+          "Arany János és Petőfi Sándor",
+          "Madách Imre és Jókai Mór",
+          "Kölcsey Ferenc és Vörösmarty"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Tündérkert' típusú meseregényeket (példa a gyermekirodalomra)?",
+        "options": [
+          "Jókai Mór",
+          "Molnár Ferenc",
+          "Bródy Sándor",
+          "Erkel Ferenc"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Pál utcai fiúk' című művet?",
+        "options": [
+          "Arany János",
+          "Molnár Ferenc",
+          "Móricz Zsigmond",
+          "Másik válasz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Ki írta a 'Légy jó mindhalálig' című művet?",
+        "options": [
+          "Móricz Zsigmond",
+          "Kosztolányi Dezső",
+          "Petőfi Sándor",
+          "Másik válasz"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Az ember tragédiája' című művet?",
+        "options": [
+          "Kosztolányi Dezső",
+          "Petőfi Sándor",
+          "Móricz Zsigmond",
+          "Madách Imre"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ki írta a 'Toldi' című művet?",
+        "options": [
+          "Móricz Zsigmond",
+          "Molnár Ferenc",
+          "Petőfi Sándor",
+          "Arany János"
+        ],
+        "answer": 4
+      },
+      {
+        "question": "Ki írta a 'János vitéz' című művet?",
+        "options": [
+          "Molnár Ferenc",
+          "Arany János",
+          "Petőfi Sándor",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Ki írta a 'Édes Anna' című művet?",
+        "options": [
+          "Arany János",
+          "Móricz Zsigmond",
+          "Kosztolányi Dezső",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "answer": 0,
+        "question": "Melyik mű bemutatja a paraszti életet realisztikus módon?",
+        "options": [
+          "Árvácska",
+          "Szindbád",
+          "A kőszívű ember fiai",
+          "Az aranyember"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik szó a határozószó?",
+        "options": [
+          "gyorsan",
+          "autó",
+          "iskola",
+          "könyv"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik része egy érvelő szövegnek?",
+        "options": [
+          "állítás, indoklás, következtetés",
+          "szereplők, cselekmény, fordulat",
+          "bevezető, párbeszéd, záróakkord",
+          "versszakok"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Mit fejez ki a szinesztézia irodalmi eszköz?",
+        "options": [
+          "érzékek keveredését",
+          "logikai ellentétet",
+          "időbeli ugrást",
+          "történelmi tényt"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik a ballada műfaji jellemzője?",
+        "options": [
+          "tragikus fordulat és lírai hangvétel",
+          "hosszú eposzi szerkezet",
+          "történeti dokumentarizmus",
+          "elbeszélő epika"
+        ]
+      },
+      {
+        "question": "Melyik mondatban van tárgyas ragozás?",
+        "options": [
+          "Az ablak nyitva.",
+          "Látom a filmet.",
+          "A fiú olvas.",
+          "A film látta a fiút."
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik kifejezés tartalmaz alliterációt?",
+        "options": [
+          "sötét sikátor",
+          "kék ég",
+          "piros alma",
+          "nagy fa"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Melyik jellemző egy epikus műre?",
+        "options": [
+          "versformák és ritmus",
+          "színpadi súlypont",
+          "hosszabb elbeszélés, cselekmény",
+          "népdal jelleg"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik retorikai eszközt használja a megszólítás (pl. 'Kedves Hallgatóság')?",
+        "options": [
+          "audience address / megszólítás",
+          "hasonlat",
+          "paradoxon",
+          "metafora"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Ki írta a 'Fekete györgy' (nem valós szerző) helyett: melyik szerző ismert a 'Pacsirta' műről?",
+        "options": [
+          "Márai Sándor",
+          "Kosztolányi Dezső",
+          "Móricz Zsigmond",
+          "Jókai Mór"
+        ],
+        "answer": 1
+      }
+    ],
+    "Műfajok és műnemek": [
+      {
+        "question": "Melyik a dráma fő jellemzője?",
+        "options": [
+          "Narráció és elbeszélői szerep",
+          "Színpadi cselekmény és párbeszéd",
+          "Tiszta elbeszélés",
+          "Kizárólag versszerű forma"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Az epika melyik műfajt foglalja magában?",
+        "options": [
+          "Vers és líra",
+          "Regény és novella",
+          "Színjáték",
+          "Drámai monológ"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi a ballada műfaji sajátossága?",
+        "options": [
+          "Komoly, dramatikus történetet mesél el versben",
+          "Rövid, humoros anekdotát ad",
+          "Történelmi krónika",
+          "Elbeszélő próza"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi jellemző a novellára?",
+        "options": [
+          "Hosszú, részletes családregény",
+          "Rövid, csattanós vagy sűrített cselekmény",
+          "Versekkel tagolt szerkezet",
+          "Színpadi szerkesztés"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mit jelent a coming-of-age (felnövés) témája a regényben?",
+        "options": [
+          "A főhős felnövekedését és önazonosságát bemutató történet",
+          "Történelmi leírást",
+          "Csak krimi műfajban fordul elő",
+          "Vallási traktátum"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik műfaj illik leginkább egy színpadi tragédiára?",
+        "options": [
+          "Komikus elbeszélés",
+          "Drámai, tragikus végkifejlet",
+          "Novella formátum",
+          "Tudományos esszé"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi a lírai én fogalma?",
+        "options": [
+          "A vers narrátora, aki személyes hangon szólal meg",
+          "A regény cselekménye",
+          "A dráma szereplőinek listája",
+          "A műfajok keveredése"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik jellemző a kritika műfajára?",
+        "options": [
+          "Objektív elemzés és értékelés egy műről",
+          "Fiktív regény",
+          "Versszerű elbeszélés",
+          "Kizárólag történelmi összefoglaló"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a publicisztikai műfaj jellemzője?",
+        "options": [
+          "Személyes vélemény, közéleti témák és meggyőzés",
+          "Csak tudományos tények közlése",
+          "Tiszta fikció",
+          "Regény"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi különbözteti meg az esszét a tanulmányszerű művektől?",
+        "options": [
+          "Személyes reflexió és esszéisztikus hangvétel",
+          "Tiszta számszerű elemzés",
+          "Színpadi formátum",
+          "Versszerű ritmus"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik műfaj jellemzően rövidebb és a cselekményre fókuszál?",
+        "options": [
+          "Regény",
+          "Novella",
+          "Epika",
+          "Eposz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A drámai művekben mi a szkript és mi a dialógus szerepe?",
+        "options": [
+          "Narráció helyett szereplők beszélnek, párbeszédek viszik előre a cselekményt",
+          "Csak leírást adnak",
+          "Zenei betétek",
+          "Tudományos magyarázat"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik műfajban gyakori a belső monológ technika?",
+        "options": [
+          "Vers és líra",
+          "Regény és novella (modern próza)",
+          "Történelmi krónika",
+          "Újságcikk"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi a tömörség és sűrítettség előnye a novellában?",
+        "options": [
+          "Felerősíti a csattanót és a koncentrált hatást",
+          "Megnehezíti az olvasást",
+          "Csökkenti a hatást",
+          "Nincs jelentősége"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik jellemzi a epika műnemet?",
+        "options": [
+          "színpadi mű",
+          "vers, költészet",
+          "regény, novella",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik jellemzi a dráma műnemet?",
+        "options": [
+          "vers, költészet",
+          "színpadi mű",
+          "regény, novella",
+          "Másik válasz"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik jellemzi a líra műnemet?",
+        "options": [
+          "regény, novella",
+          "vers, költészet",
+          "színpadi mű",
+          "Másik válasz"
+        ],
+        "answer": 2
+      },
+      {
+        "answer": 0,
+        "question": "Melyik múzeumhoz kapcsolódik Petőfi Sándor emléke?",
+        "options": [
+          "Petőfi Irodalmi Múzeum",
+          "Magyar Nemzeti Múzeum",
+          "Szépművészeti Múzeum",
+          "Nemzeti Galéria"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik korszakhoz tartozik Petőfi Sándor?",
+        "options": [
+          "reformkor",
+          "szimbolizmus",
+          "barokk",
+          "romantika"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Ki írta a 'Légy jó mindhalálig' című ifjúsági regényt?",
+        "options": [
+          "Molnár Ferenc",
+          "Jókai Mór",
+          "Móricz Zsigmond",
+          "Márai Sándor"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Milyen célt szolgál a metafora egy szövegben?",
+        "options": [
+          "képzeteket teremt és gazdagítja a jelentést",
+          "pontosan megnevezi a tárgyat",
+          "helyettesíti a rímeket",
+          "korrigálja a nyelvtant"
+        ]
+      },
+      {
+        "question": "Melyik írásmód helyes?",
+        "options": [
+          "hétfon",
+          "hetfőn",
+          "hétfőn",
+          "hétfőn 3"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik mű Móra Ferenc tollából származik?",
+        "options": [
+          "Pál utcai fiúk",
+          "Kincskereső kisködmön",
+          "Légy jó mindhalálig",
+          "Vuk"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit vizsgál a karakterfejlődés egy műben?",
+        "options": [
+          "a szerző életét",
+          "a kiadás körülményeit",
+          "a borítót",
+          "a szereplő belső változásait"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik a felszólítómód példája?",
+        "options": [
+          "Menj",
+          "Menni fogok.",
+          "Mentem.",
+          "Menj be!"
+        ],
+        "answer": 3
+      }
+    ],
+    "Stilisztikai és retorikai eszközök": [
+      {
+        "question": "Mi a metafora?",
+        "options": [
+          "Két dolog közötti közvetlen átvitel (átvitt értelem)",
+          "Hangutánzó szó",
+          "Szóismétlés",
+          "Rím"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a metonímia?",
+        "options": [
+          "Helyettesítés: egy dolog megnevezése egy hozzá kapcsolódó dologgal",
+          "Szó szerinti értelem",
+          "Rímkép",
+          "Versmérték"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi az alliteráció?",
+        "options": [
+          "Azonos hangzású kezdőhangok ismétlődése a szavakban",
+          "Szóismétlés a sor végén",
+          "Szinonimák használata",
+          "Érvelési hiba"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a hiperbola?",
+        "options": [
+          "Túlzás, felnagyított állítás",
+          "Hangutánzó szó",
+          "Idézet más műből",
+          "Szórend"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a paradoxon?",
+        "options": [
+          "Első olvasatra ellentmondásos, de mélyebb értelemben igaz állítás",
+          "Szórendhiba",
+          "Helyesírási szabály",
+          "Különleges rím"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a megszemélyesítés (personifikáció)?",
+        "options": [
+          "Élettelen dolog emberi tulajdonságainak adása",
+          "Rímfajta",
+          "Szófajok keveredése",
+          "Történeti utalás"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a szinekdoché?",
+        "options": [
+          "A rész egész helyettesítése vagy fordítva (pl. 'kezünk' az emberek helyett)",
+          "Rímkép típusa",
+          "Versforma",
+          "Narrátor típusa"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a retorikai kérdés célja egy szövegben?",
+        "options": [
+          "Olvasó figyelmének felkeltése és gondolkodásra ösztönzés",
+          "Helyesírás ellenőrzése",
+          "Versritmus szabályozása",
+          "Címadás"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi az epifora?",
+        "options": [
+          "Ugyanannak a szó vagy szerkezet ismétlődése a mondatok végén",
+          "Ugyanaz a szó a sor elején",
+          "Folyamatos rím",
+          "Szerzői kommentár"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi az anafora?",
+        "options": [
+          "A mondatok vagy sorok elején ismétlődő szó vagy kifejezés",
+          "Rímfajta",
+          "Szótagolás",
+          "Mondatrend"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a synekdoché és metonímia közti különbség röviden?",
+        "options": [
+          "Synekdoché a rész-egész viszony; metonímia kapcsolat alapú helyettesítés",
+          "Nincs különbség",
+          "Mindkettő rímfajta",
+          "Mindkettő metrika"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mire használják az iróniát irodalmi szövegben?",
+        "options": [
+          "Kettős jelentés és kritika kifejezésére, gyakran ellentmondásos hangnemben",
+          "Csak dicséretre",
+          "Logikai bizonyításra",
+          "Nyers történeti bemutatásra"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a paralellizmus (párhuzam)?",
+        "options": [
+          "Hasonló szerkezetű mondatok vagy tagmondatok ismétlődése",
+          "Rendszertelen rím",
+          "Összetett igeidők használata",
+          "Dalos betét"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik stilisztikai eszköz alkalmas leginkább a fokozás kifejezésére?",
+        "options": [
+          "Litotesz (kifogásolás)",
+          "Hiperbola (túlzás)",
+          "Alliteráció",
+          "Antitézis"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi az allegória?",
+        "options": [
+          "Hosszabb metafora vagy szimbólumrendszer, amely egész művet áthat",
+          "Rövid szóvicc",
+          "Helyesírási eszköz",
+          "Narrátori technika"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit jelent a(z) 'metafora' retorikai eszköz?",
+        "options": [
+          "azonos kezdőhangok ismétlődése",
+          "kapcsolat-alapú helyettesítés",
+          "átvitt értelem",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mit jelent a(z) 'alliteráció' retorikai eszköz?",
+        "options": [
+          "átvitt értelem",
+          "kapcsolat-alapú helyettesítés",
+          "azonos kezdőhangok ismétlődése",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Mit jelent a(z) 'metonímia' retorikai eszköz?",
+        "options": [
+          "azonos kezdőhangok ismétlődése",
+          "átvitt értelem",
+          "kapcsolat-alapú helyettesítés",
+          "Másik válasz"
+        ],
+        "answer": 3
+      },
+      {
+        "answer": 0,
+        "question": "Mit jelent a szövegkörnyezet a szövegértelmezésben?",
+        "options": [
+          "a szöveg körüli információk, amelyek befolyásolják a jelentést",
+          "a szó jelentése önmagában",
+          "a szerző személyes élete",
+          "a kiadás éve"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik költőhöz kapcsolódik a 'József Attila' név?",
+        "options": [
+          "József Attila",
+          "Petőfi Sándor",
+          "Ady Endre",
+          "Weöres Sándor"
+        ]
+      },
+      {
+        "answer": 2,
+        "question": "Melyik mű köthető a reformkorhoz?",
+        "options": [
+          "Szerelem és élet",
+          "Az ember tragédiája",
+          "A kőszívű ember fiai",
+          "Ábel a rengetegben"
+        ]
+      },
+      {
+        "answer": 2,
+        "question": "Melyik költő ismert a 'Tiszta szívvel' költeményéről?",
+        "options": [
+          "Ady Endre",
+          "Petőfi Sándor",
+          "József Attila",
+          "Arany János"
+        ]
+      },
+      {
+        "question": "Melyik szó helyes ragozása: 'ő' többes szám első személyű birtokosa?",
+        "options": [
+          "őké",
+          "őkéi",
+          "ötöké",
+          "ötöké 3"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik toldalék jelzi a birtokost?",
+        "options": [
+          "-nak",
+          "-ban",
+          "-é",
+          "-val"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik formában helyes a hosszú magánhangzó jelölése?",
+        "options": [
+          "haaz",
+          "ház",
+          "haz",
+          "hàz"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik módszer segít a szöveg fő gondolatának megtalálásában?",
+        "options": [
+          "kivonat készítése",
+          "illusztráció",
+          "szó szerinti fordítás",
+          "idézetmásolás"
+        ],
+        "answer": 0
+      }
+    ],
+    "Nyelvtan – szófajok": [
+      {
+        "question": "Melyik szófaj a 'kutya'?",
+        "options": [
+          "Ige",
+          "Főnév",
+          "Melléknév",
+          "Határozószó"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik szófaj a 'szép'?",
+        "options": [
+          "Főnév",
+          "Ige",
+          "Melléknév",
+          "Névelő"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik szófaj a 'fut'?",
+        "options": [
+          "Ige",
+          "Főnév",
+          "Határozószó",
+          "Melléknév"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a határozószó?",
+        "options": [
+          "gyorsan",
+          "asztal",
+          "szép",
+          "ő"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a névelő a magyarban?",
+        "options": [
+          "a / az",
+          "és",
+          "de",
+          "mert"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik szófaj fejezi ki a birtokviszonyt általában?",
+        "options": [
+          "Igék",
+          "Névmások és birtokos személyjelek",
+          "Határozók",
+          "Kötőszavak"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik például személyes névmás?",
+        "options": [
+          "ő",
+          "itt",
+          "nagyon",
+          "és"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik szó viszi a cselekvést a mondatban (általában)?",
+        "options": [
+          "Alany",
+          "Állítmány (ige)",
+          "Tárgy",
+          "Határozó"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Melyik szóalkotási mód a képzés?",
+        "options": [
+          "Új szó képzése toldalékokkal",
+          "Szavak összevonása",
+          "Szavak átvétele más nyelvből",
+          "Helynév megváltoztatása"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik toldalék jelöl általában birtokot?",
+        "options": [
+          "-m (pl. házam)",
+          "-t (tárgyjelölő)",
+          "-ban (helyhatározó)",
+          "-é (nem toldalék)"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik a határozott számnév?",
+        "options": [
+          "kettő",
+          "néhány",
+          "sok",
+          "több"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik szó a kötőszó?",
+        "options": [
+          "és",
+          "fut",
+          "asztal",
+          "szép"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a képző (szóalkotás) példa?",
+        "options": [
+          "-ság (pl. szabadság)",
+          "asztal",
+          "fut",
+          "nincs toldalék"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a határozott névmás?",
+        "options": [
+          "ez",
+          "valaki",
+          "valami",
+          "senki"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik toldalék jelöli a tárgyat?",
+        "options": [
+          "-t",
+          "-m",
+          "-ban",
+          "-vel"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik az irodalomra jellemző állítás?",
+        "options": [
+          "Hibás1",
+          "Hibás2",
+          "Hibás3",
+          "Fontos irodalmi ismeret"
+        ],
+        "answer": 4
+      },
+      {
+        "answer": 0,
+        "question": "Melyik technika segít a szöveg fő gondolatának megtalálásában?",
+        "options": [
+          "összegzés",
+          "másolás",
+          "illusztráció készítése",
+          "fordítás"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik mondatban van alárendelt mellékmondat?",
+        "options": [
+          "A könyv, amit olvastam, érdekes.",
+          "A fiú focizik.",
+          "Az ajtó nyitva van.",
+          "Süt a nap."
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik szófaj a 'minden' szó a 'minden nap' kifejezésben?",
+        "options": [
+          "névmás",
+          "határozószó",
+          "melléknév",
+          "ige"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik műfaj a 'novella'?",
+        "options": [
+          "rövid elbeszélés",
+          "dráma",
+          "eposz",
+          "vers"
+        ]
+      },
+      {
+        "question": "Hogyan jelöljük a közvetlen idézetet a szövegben?",
+        "options": [
+          "félkövér betűvel",
+          "idézőjelek használatával",
+          "aláhúzással",
+          "szögletes zárójelekkel"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Ki írta a 'Toldi' című elbeszélő költeményt?",
+        "options": [
+          "Arany János",
+          "Jókai Mór",
+          "Petőfi Sándor",
+          "Weöres Sándor"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Melyik műfajra jellemző a párbeszéd?",
+        "options": [
+          "vers",
+          "dráma",
+          "regény",
+          "esszé"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit jelent a szinonima?",
+        "options": [
+          "ellentétet kifejező szó",
+          "hangutánzó szó",
+          "azonos vagy hasonló jelentésű szó",
+          "szótári definíció"
+        ],
+        "answer": 2
+      }
+    ],
+    "Mondattan": [
+      {
+        "question": "Mi az alany szerepe a mondatban?",
+        "options": [
+          "A cselekvést végző személy vagy dolog",
+          "A cselekvés tárgya",
+          "Időhatározó",
+          "Helyhatározó"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a tárgy mondatrész?",
+        "options": [
+          "A cselekvés tárgya, akit/amit ér",
+          "A cselekvést végzi",
+          "Idő kimutatása",
+          "Helyi meghatározás"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi az állítmány (predikátum)?",
+        "options": [
+          "A mondat cselekvését kifejező rész (ige vagy igei szerkezet)",
+          "A mondat alanya",
+          "A mondat tárgya",
+          "Mondatfajta"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik mondatfajta kérdés?",
+        "options": [
+          "Kijelentő",
+          "Felszólító",
+          "Kérdő",
+          "Felhívó"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik elem a határozó?",
+        "options": [
+          "Itt (helyhatározó)",
+          "Én (alany)",
+          "Fut (állítmány)",
+          "Könyv (tárgy)"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik mondatban van mellékmondat?",
+        "options": [
+          "Ha esik az eső, elmarad a kirándulás.",
+          "Süt a nap.",
+          "Olvasok.",
+          "Fut a kutya."
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a mellékmondat funkciója?",
+        "options": [
+          "Kiegészíti vagy meghatározza az alárendelt viszonyban álló tagmondatot",
+          "Helyettesíti az alanyt",
+          "Csak rímel",
+          "Semmi szerepe nincs"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a leggyakoribb szórend a magyar mondatban (alap)?",
+        "options": [
+          "SVO (Alany–Állítmány–Tárgy)",
+          "VSO",
+          "OSV",
+          "OVS"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi jellemzi a felszólító mondatot?",
+        "options": [
+          "Cselekvést kér vagy parancsol (pl. 'Menj!')",
+          "Kérdést tesz fel",
+          "Leíró megállapítást tartalmaz",
+          "Idézetet közöl"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit nevezünk összetett mondatnak?",
+        "options": [
+          "Több tagmondatból álló mondat",
+          "Egyetlen egyszerű mondat",
+          "Csak egy szó",
+          "Versszerű sor"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik mondatfajta jellemző az indirekt beszédre?",
+        "options": [
+          "Kijelentő (gyakran átvezetéssel)",
+          "Felszólító",
+          "Interblokk",
+          "Szlogen"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik kötőszó alárendelő?",
+        "options": [
+          "ha",
+          "és",
+          "vagy",
+          "de"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik példa mutat be ok-okozati mellékmondatot?",
+        "options": [
+          "Mivel esett az eső, otthon maradtunk.",
+          "Amikor felkelt a nap, indultunk.",
+          "Ha eljön, örülni fogok.",
+          "Bár sokan voltak, sikerült"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik rész a mondatban az indoklás jellegű kiegészítés?",
+        "options": [
+          "Okhatározó",
+          "Időhatározó",
+          "Helyhatározó",
+          "Módhatározó"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit nevezünk predikátumnak összetett állítmánynál?",
+        "options": [
+          "Az igei, igei-névszói vagy többtagú állítmányt",
+          "Csak az alanyt",
+          "Csak a tárgyat",
+          "A mondat végét"
+        ],
+        "answer": 1
+      },
+      {
+        "answer": 3,
+        "question": "Melyik szótagolás hibás?",
+        "options": [
+          "ma-gyar",
+          "is-ko-la",
+          "kö-nyv",
+          "szé-pen"
+        ]
+      },
+      {
+        "answer": 2,
+        "question": "Melyik szerző írta a 'Pacsirta' című regényt?",
+        "options": [
+          "Kosztolányi Dezső",
+          "Rejtő Jenő",
+          "Móricz Zsigmond",
+          "Fekete István"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik szó a következő mondatban főnév? 'A kutya az udvaron játszik.'",
+        "options": [
+          "kutya",
+          "az",
+          "udvaron",
+          "játszik"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik fogalom illik leginkább a 'metafora' meghatározására?",
+        "options": [
+          "átvitt értelem",
+          "ismétlés",
+          "hangutánzás",
+          "személyes levél"
+        ]
+      },
+      {
+        "question": "Melyik a helyes kötőszó?",
+        "options": [
+          "ésse",
+          "és",
+          "és 3",
+          "ész"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik irodalmi korszak jellemzője a realizmus?",
+        "options": [
+          "idealizált történetek",
+          "tárgyilagos, részletes ábrázolás",
+          "erősen szimbolikus költészet",
+          "abszurd témák"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a funkciója a paradoxonnak irodalmi szövegben?",
+        "options": [
+          "rímképzés",
+          "szereplő leírása",
+          "mondatszerkesztés",
+          "meglepő ellentmondás kifejezése"
+        ],
+        "answer": 3
+      },
+      {
+        "question": "Melyik korszakhoz tartozik Jókai Mór?",
+        "options": [
+          "reformkor",
+          "modernizmus",
+          "avantgárd",
+          "klasszicizmus"
+        ],
+        "answer": 0
+      }
+    ],
+    "Verselés, ritmus és rím": [
+      {
+        "question": "Mi a rím?",
+        "options": [
+          "Azonos vagy hasonló hangzású sorvégződések",
+          "Szóhosszúság mérése",
+          "Mondattan szabály",
+          "Szórend"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a belső rím?",
+        "options": [
+          "A sor közepén és végén lévő hasonló hangzás",
+          "Csak a sorok végén lévő rím",
+          "Nincs rím",
+          "Mondattan eleme"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi az alliteráció a versben?",
+        "options": [
+          "Azonos kezdőhangok ismétlődése a sorokban",
+          "Rímkép típus",
+          "Szótagszám meghatározása",
+          "Szófaj"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a jambus?",
+        "options": [
+          "Ritmikai egység, amelyben egy gyenge és egy erős szótag váltakozik (pl. da-DUM)",
+          "Rímfajta",
+          "Mellékmondat típus",
+          "Költői eszköz"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a jambikus ütem jellemzője?",
+        "options": [
+          "Gyenge–erős szótagok ismétlődése",
+          "Erős–gyenge szótagok ismétlődése",
+          "Nincsenek szótagok",
+          "Csak prózában fordul elő"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a rímképlet?",
+        "options": [
+          "A vers sorainak rímelési sémája (pl. aabb, abab)",
+          "Szótagok száma",
+          "Mondatrend típusa",
+          "Szöveg műfaja"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mely rímfajta jellemző, ha a magánhangzók egyeznek, de a mássalhangzók különböznek?",
+        "options": [
+          "Fogyó rím",
+          "Asszonánc (részleges rím)",
+          "Teljes rím",
+          "Változó rím"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi a szabad vers?",
+        "options": [
+          "Rím és kötött metrika nélküli vers",
+          "Szigorúan jambikus vers",
+          "Csak próza",
+          "Történelmi műfaj"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a tercina?",
+        "options": [
+          "Háromsoros rímképpel bíró versforma",
+          "Két soros rím",
+          "Öt soros vers",
+          "Eltérő versforma"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mit jelent a hangsúlyos verselés?",
+        "options": [
+          "A hangsúlyok számát követi a ritmus (pl. magyar népi dalokban gyakori)",
+          "Szótagok számát követi",
+          "Nincs ritmus",
+          "Csak prozai stílus"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi jellemzi a korszakos költészetet metrika szempontjából?",
+        "options": [
+          "Változó: lehet kötött és szabad vers is",
+          "Mindig kötött forma",
+          "Mindig szabad vers",
+          "Nincs költészet"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a verssor?",
+        "options": [
+          "A vers egy sora (egy ritmikai egység)",
+          "A szerkezet egészének címe",
+          "Szótagszám mutatója",
+          "Rímképlet"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik kifejezés írja le a sorvégi rímek mintáját?",
+        "options": [
+          "Rímképlet",
+          "Metrika",
+          "Mondattan",
+          "Szófaj"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Mi a szonett?",
+        "options": [
+          "14 soros, rímképpel és metrikai szabályokkal rendelkező versforma",
+          "Rövid epika",
+          "Dramatikus monológ",
+          "Történelmi elbeszélés"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Melyik a leggyakoribb rímképlet a magyar népdaloknál?",
+        "options": [
+          "aabb",
+          "abab",
+          "abba",
+          "abcd"
+        ],
+        "answer": 1
+      },
+      {
+        "answer": 3,
+        "question": "Melyik szerző az avantgárdhoz kötődik?",
+        "options": [
+          "Kosztolányi Dezső",
+          "Tóth Árpád",
+          "Radnóti Miklós",
+          "Kassák Lajos"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik toldalék jelöli a többes számot?",
+        "options": [
+          "-k",
+          "-t",
+          "-nak",
+          "-ban"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Melyik a kérdőszó a következő mondatban: 'Mikor kezdődik az előadás?'",
+        "options": [
+          "Mikor",
+          "kezdődik",
+          "az",
+          "előadás"
+        ]
+      },
+      {
+        "answer": 0,
+        "question": "Mi jellemzi a realizmust az irodalomban?",
+        "options": [
+          "valósághű ábrázolás",
+          "fantázia és mitológia",
+          "erősen szimbolikus nyelvezet",
+          "abszurd elemek"
+        ]
+      },
+      {
+        "question": "Melyik kifejezés alkalmas hivatalos stílusra?",
+        "options": [
+          "Tisztelt Hölgyem/Uram!",
+          "Szia haver!",
+          "Csáó!",
+          "Na szia"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Melyik mondatban szerepel elöljárós szerkezet?",
+        "options": [
+          "Séta volt.",
+          "A házat megjavították.",
+          "A ház előtt állok.",
+          "Álltam ott."
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Mi az a tézis egy érvelő szövegben?",
+        "options": [
+          "a fő állítás, amelyet bizonyítanak",
+          "a záró idézet",
+          "a szerző életrajza",
+          "a bevezető rész"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Melyik szó ellentéte az 'könnyű'-nek?",
+        "options": [
+          "gyors",
+          "olcsó",
+          "nehéz",
+          "meleg"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}
